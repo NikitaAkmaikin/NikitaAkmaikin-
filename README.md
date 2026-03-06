@@ -123,10 +123,10 @@
 
 ### 🧠 PsyChronos
 **Интерактивная энциклопедия психологии**
+ <a href="https://psychronos.ru/">psychronos.ru</a>
 
 12 исторических эпох · 46 школ · 150+ учёных  
 Полнотекстовый поиск на русском, модуль тестирования.
-
 `NestJS` `Prisma` `PostgreSQL` `React` `Next.js`
 
 </td>
@@ -165,13 +165,6 @@ Real-time уведомления (SSE/WebSocket), автоматические �
 <p align="center">
   <a href="https://www.codewars.com/users/FRILANSERxxx">
     <img src="https://www.codewars.com/users/FRILANSERxxx/badges/large" alt="Codewars"/>
-  </a>
-</p>
-
-<!-- ACTIVITY GRAPH -->
-<p align="center">
-  <a href="https://github.com/NikitaAkmaikin">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=NikitaAkmaikin&bg_color=0d1117&color=c9d1d9&line=1f6feb&point=238636&area=true&area_color=1f6feb&hide_border=true&custom_title=Contribution%20Graph" alt="Activity Graph" width="100%"/>
   </a>
 </p>
 
